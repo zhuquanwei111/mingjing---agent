@@ -1,5 +1,10 @@
 # 版本变更
 
+## 1.1.0-rc.1（2026-12-23 · 四层渐进式规则架构与按需技能扩展）
+
+- 确立“极简常驻根 `AGENTS.md`（目标 ≤ 100 行，机械上限 120 行，禁将归档资料设为前置必读）→ 单一事实源专题/局部文档 → 按需 `.agents/skills/*/SKILL.md`（机械上限 120 行）→ 确定性脚本/CI 门禁”四层规则架构，并更新 [AGENTS 模板](templates/agents.md)与 [采用依据](sources.md)。
+- 新增跨项目通用技能 [independent-review](skills/independent-review/SKILL.md)（统一方案可行性评审与提交前代码审查规程，严格区分原生子代理 `solution_reviewer` 与备用 CLI 关卡 `solution-reviewer` 枚举）及 [tech-selection-and-triage](skills/tech-selection-and-triage/SKILL.md)（最终效果优先、四类复用边界划分与五步上游优先排障）；原样保留 [评审模板](templates/review.md) 与 [原生角色](agents/solution-reviewer.toml) 兼容既有脚本与单测。
+
 ## 待合并：原生方案评审优先（2026-11-23）
 
 - 新增通用和项目级 `solution_reviewer` 子代理角色定义；主 Agent 先使用原生独立上下文评审，必要时退回 CLI 或人工新会话。
