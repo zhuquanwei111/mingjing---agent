@@ -60,7 +60,7 @@
    - **根与技能预算：** 根 `AGENTS.md` 为 41 行（≤ 100 行目标与 120 行机械上限）；`engineering-handoff`、`independent-review`、`tech-selection-and-triage` 三份 `SKILL.md` 分别为 13、31、33 行（≤ 120 行机械上限）。
    - **全量检查与多 Python 兼容：** `make check` 通过（42 个 Python 文件语法、19 项架构边界单测、29 项脚本单测、38 份项目文档与 16 份规范包文档校验退出 0）；系统 `/usr/bin/python3`（`Python 3.9.6`）运行 `--package` 与仓库全量检查均退出 0。
    - **独立导出与零耦合核验：** 将 `engineering-standard/` 复制到仓库外 `mktemp -d` 临时目录执行 `--package` 通过，注入越界链接负例返回非零；全包 grep 确认零明镜业务/架构专有术语耦合。
-   - **外部/客户端边界说明：** 本机 `/Users/mac/.local/bin/codex` 包装脚本返回未安装 `@openai/codex` CLI，因此本轮独立方案评审与独立代码审查均通过当前宿主原生无历史只读子代理完成；未获明确远端推送授权前停在本地分支 `codex/project-rules-optimization` 提交，GitHub ARM64 `P1 acceptance` 待后续用户授权推送 PR 后在远端执行。
+   - **外部/客户端边界说明：** 本机 `/Users/mac/.local/bin/codex` 包装脚本返回未安装 `@openai/codex` CLI，因此本轮独立方案评审与独立代码审查均通过当前宿主原生无历史只读子代理完成；同时已按用户确认同步优化本机双端全局规则（备份原件并统一任务分支 PR 自动交付闭环、禁止直推 `main`/强推/自动合并），恢复根 `AGENTS.md` 的 R3 任务分支自动推送与 PR 交付口径并推送远端验证 GitHub 原生 ARM64 `P1 acceptance`。
 
 ## 2026-11-25 · 明镜项目的成熟工程能力复用原则
 
