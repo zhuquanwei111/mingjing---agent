@@ -19,11 +19,11 @@
 | 首期设计历史原件 | [九份原件、文件指纹与 W0 设计回执](tasks/reviewed-deliverables.md) | 用于追溯早期业务范围、组件计划和验收设计；现行建设按上列最终架构执行 |
 | 技术决定 | [ADR 目录](adr/) | 记录拟议、接受、替代与撤回，状态必须与当前事实一致 |
 
-[历史方案与证据导航](archive/README.md)列出旧技术方案、仍被加载的工程规则、仍运行的回归，以及固定原件的用途。
+[历史方案与证据导航](archive/README.md)列出旧技术方案、已校准合入根规则的历史工程原件、仍运行的回归，以及固定原件的用途。
 
 ## 当前架构与历史的区别
 
-- [v1 历史工程交付包](archive/engineering-v1/README.md)已迁至归档目录。根 AGENTS 继续要求读取[原工程规则](archive/engineering-v1/AGENTS.md)，按[根规则](../AGENTS.md)保留安全、阶段及停止条件，冲突判据按 R3 修订。新任务按现行架构与实施门禁接续。
+- [v1 历史工程交付包](archive/engineering-v1/README.md)已迁至归档目录；其中仍有效的安全、业务、编码及停止红线已按 R3 校准并完整合入[根规则](../AGENTS.md)，归档原件仅供历史追溯，不再作为前置必读规则。新任务按现行架构与实施门禁接续。
 - [v2 路线 B 开发包候选 PR #6](https://github.com/zhuquanwei111/mingjing---agent/pull/6) 已关闭，保留为**未合并的历史候选交付**，当前 main 不含该目录；不按该技术栈继续新建设。可复用契约和验证资产须按新组合复核。
 - [早期架构评审 PR #7](https://github.com/zhuquanwei111/mingjing---agent/pull/7) 已合并，曾要求修订；[后续完整产品独立终裁 PR #14](https://github.com/zhuquanwei111/mingjing---agent/pull/14) **已合并，曾确认调整后的路线 B 为当时开发基线**。两次评审对应历史阶段；保留原证据，不再将 B 视作新开发指令。
 - [独立 Reviewer 机制 PR #8](https://github.com/zhuquanwei111/mingjing---agent/pull/8) 已合并，属于工程流程，不替代产品架构终裁。

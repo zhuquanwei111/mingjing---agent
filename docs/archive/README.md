@@ -6,7 +6,7 @@
 | --- | --- |
 | [Mastra 方案与 H1/H2](mastra-20261126/README.md) | 在固定提交查当时的契约、供应商版本、试验范围与失败记录；新的工程判据按 R3 生效修订执行。 |
 | [路线 B 与 PR #14](route-b/designs/whole-product-decision.md) | 追溯早期需求、技术比较、裁决及局部实验。 |
-| [v1 工程包](engineering-v1/README.md) | 旧选型供追溯。[原工程规则](engineering-v1/AGENTS.md)仍由[根 AGENTS](../../AGENTS.md)加载，冲突条款按现行需求执行。 |
+| [v1 工程包](engineering-v1/README.md) | 旧选型供追溯。[原工程规则](engineering-v1/AGENTS.md)中仍有效的安全、业务、编码与停止红线已按 R3 校准合入[根 AGENTS](../../AGENTS.md)，原件只读保留供历史查证。 |
 | [P1/P2 运行回归](legacy-runtime/README.md) | 复现旧实现和故障结果。仓库 CI 仍从这里运行，DeerFlow 的 W0/G 另行取证。 |
 | [九件首期与 W0 设计原件](../tasks/reviewed-deliverables.md) | 核验首期范围、旧宿主设计、原始字节和固定来源；现行阶段按[门禁](../designs/architecture-final/gates-and-risks.md)签收。 |
 

@@ -1,6 +1,6 @@
 # Codex 开发与交付流程
 
-以下命令从仓库根目录执行。先读根目录 `AGENTS.md`；[原工程规则](archive/engineering-v1/AGENTS.md)按[现行需求修订](requirements/current-engineering-requirements.md)和[阶段交叉表](designs/current-architecture-baseline.md#stage-gate-crosswalk)使用。合并门禁中的 P1/P2 回归只验证历史实现；DeerFlow 的实际制品和功能按 H、W0 及后续关口分别确认。本页把已有项目检查、Codex 独立审查和 GitHub 交付串起来，不增加自研调度器或 review-loop 脚本。
+以下命令从仓库根目录执行。先读根目录 [AGENTS.md](../AGENTS.md)（已按[现行需求修订](requirements/current-engineering-requirements.md)与[阶段交叉表](designs/current-architecture-baseline.md#stage-gate-crosswalk)完整合入原 v1 仍有效的安全、业务与停止红线，不再将归档区 v1 规则设为前置必读）。合并门禁中的 P1/P2 回归只验证历史实现；DeerFlow 的实际制品和功能按 H、W0 及后续关口分别确认。本页维护明镜的验证矩阵、环境分工、独立代码审查命令与 GitHub 交付细节；通用独立评审、选型排障与任务接续按需读取 `.agents/skills/` 对应技能，不增加自研调度器或 review-loop 脚本。
 
 通用生命周期、独立方案评审与接入证据见[明镜工程规范](engineering-standard.md)。
 
@@ -22,14 +22,14 @@
 
 ### 开发入口与记录检查
 
-`python3 scripts/check_development_docs.py` 检查开发入口和任务记录中的常规行内相对文件链接；缺失入口或目标会返回失败。`--status --task docs/tasks/<task>.md` 另外显示只读 Git 状态及任务入口，供 Agent 开始或恢复任务时使用。它不检查网页可用性、Markdown 锚点或引用式链接、文字真实性、授权或会话理解，也不会把文件存在等同于任务完成。修改行为、目录或验收入口时，同步核对指向它们的开发文档。
+`python3 scripts/check_development_docs.py` 检查开发入口和任务记录中的常规行内相对文件链接、根 `AGENTS.md` 行数预算与禁引归档边界，以及规范包全部 `SKILL.md` 元数据与 `.agents/skills/` 接入；缺失入口、超预算或错配会返回失败。`--status --task docs/tasks/<task>.md` 另外显示只读 Git 状态及任务入口，供 Agent 开始或恢复任务时使用。它不检查网页可用性、Markdown 锚点或文字语义真实性，也不会把文件存在等同于任务完成。修改行为、目录或验收入口时，同步核对指向它们的开发文档。
 
 
 ## 共用的验证入口
 
 | 命令 | 实际验证范围 | 前置条件 |
 | --- | --- | --- |
-| `make check` | Python/Shell 语法、代码空白、核心静态依赖边界及其用例、开发入口和任务记录的行内相对文件链接；不等于类型、业务或完整安全验收 | Python 3.10+、Git、sh/bash；服务运行仍用锁定的 Python 3.12 |
+| `make check` | Python/Shell 语法、代码空白、核心静态依赖边界及其用例、脚本单测、开发入口和任务记录的行内相对文件链接、根规则预算与技能校验；不等于类型、业务或完整安全验收 | Python 3.10+、Git、sh/bash；服务运行仍用锁定的 Python 3.12 |
 | `make smoke` | 现有 macOS Temporal CLI 冒烟脚本 | 按 [P1 README](archive/legacy-runtime/p1-walking-skeleton/README.md)准备 `docs/archive/legacy-runtime/p1-walking-skeleton/.venv` 和已校验的 `.p1/bin/temporal` |
 | `make acceptance` | 既有全验收、备份恢复、Temporal 重启、独立重建；失败即停 | 隔离的 Linux ARM64 或 x86_64 环境与 Docker Compose |
 | `make p2-acceptance` | P2 迁移和公共层测试，包含真实 PostgreSQL、Temporal 及 LangGraph | 独立 Linux ARM64/x86_64 checkout 与 Docker Compose |
