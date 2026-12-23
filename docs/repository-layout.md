@@ -26,7 +26,7 @@
 
 | 来源 | 目标 / 处理方式 | 校验与适用范围 |
 | --- | --- | --- |
-| `mingjing-codex-engineering-v1/`（原址） | [v1 历史包](archive/engineering-v1/README.md)已按原名整体迁入 `docs/archive/engineering-v1/` | 根 AGENTS 显式加载[迁入的原规则](archive/engineering-v1/AGENTS.md)；[迁移任务](tasks/directory-governance.md)记录完整树及引用核对 |
+| `mingjing-codex-engineering-v1/`（原址） | [v1 历史包](archive/engineering-v1/README.md)已按原名整体迁入 `docs/archive/engineering-v1/` | 原有效红线已按 R3 校准完整合入[根 AGENTS](../AGENTS.md)，归档原件只读保留供追溯；[迁移任务](tasks/directory-governance.md)记录完整树及引用核对 |
 | PR #6 的 `mingjing-codex-engineering-v2/` | 历史候选材料；受审后按维护者认可的历史设计目录归档，选择性复用契约和证据 | PR #6 已关闭且未合并，不是现行实施基线；先核[现行架构](designs/current-architecture-baseline.md)及该 PR 实际状态，不得凭空从主分支搬迁不存在的文件 |
 | 已有 `docs/PLANS.md`、`docs/configuration.md`、`docs/development.md` | 原路径先保持，作为工作流程和配置事实入口 | 不为了目录整齐迁移活跃脚本引用的路径 |
 | `core/P2_REPORT.md`、`p1-walking-skeleton/P1_REPORT.md` | [历史运行目录](archive/legacy-runtime/README.md)内保留与源码对应的报告 | 根 Makefile 接续原回归入口；证据按固定版本核验 |

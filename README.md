@@ -10,7 +10,7 @@
 
 ## 用 Codex 开发
 
-在 Codex 图形界面选择仓库根目录，从 [AGENTS.md](AGENTS.md) 进入。
+在 Codex 或兼容 `AGENTS.md` / `.agents/skills/` 的客户端选择仓库根目录，从 [AGENTS.md](AGENTS.md) 进入。
 用户通过对话交代目标和查看结果；以下命令由 Agent 执行，用户仍可自愿用终端复核。
 项目级权限默认使用 `workspace-write` 和 `on-request`；需信任项目后加载，
 不替换个人模型、供应商和认证配置。
@@ -44,7 +44,7 @@ Daytona 跑完整验收前需确认其当前 Docker/Compose 能力。
 - [目录结构与持续文档治理规则](docs/repository-layout.md)
 - [当前架构与实施门禁](docs/designs/current-architecture-baseline.md) · [历史 PR #14 终裁](docs/archive/route-b/designs/whole-product-decision.md)
 
-- [历史 v1 开发包（有效的工程规则仍需保留）](docs/archive/engineering-v1/README.md)
+- [历史 v1 开发包（有效红线已合入根 AGENTS，原件只读留档）](docs/archive/engineering-v1/README.md)
 - [P1 运行与复现说明](docs/archive/legacy-runtime/p1-walking-skeleton/README.md)
 - [P2 接口与操作手册](docs/archive/legacy-runtime/core/README.md)
 - [开发流程的来源与适配说明](docs/development.md#采用依据与核验版本)
